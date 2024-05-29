@@ -18,22 +18,22 @@
 * Users should be able to view all products as well as their own products.
 * Users should be able to create a product.
 * Users should be able to update their product(s)
- - An update button beside the product and the product owner can update the name, picture, price, and description.
- - Modal pop up with the form of product update.
+  - An update button beside the product and the product owner can update the name, picture, price, and description.
+  - Modal pop up with the form of product update.
 * Users should be able to delete their Product(s).
- - An delete button beside the product and the product owner delete the product.
- - Modal pop up with delete and cancel buttons.
+  - An delete button beside the product and the product owner delete the product.
+  - Modal pop up with delete and cancel buttons.
 ## 3.Reviews
 * Users should be able to view all reviews on a product.
 * Users should be able to create a review for a product.
- - if the user is the product owner, he cannot write a review
- - Modal pop up with the form of review submit.
+  - if the user is the product owner, he cannot write a review
+  - Modal pop up with the form of review submit.
 * Users should be able to update their review for a product.
- - An edit sign beside the review and the review owner can update the rating and the comment
- - Modal pop up with the form of review update.
+  - An edit sign beside the review and the review owner can update the rating and the comment
+  - Modal pop up with the form of review update.
 * Users should be able to delete their review from a product.
- - An delete sign beside the reviwe and the review owner delete it.
- - Modal pop up with delete and cancel buttons.
+  - An delete sign beside the reviwe and the review owner delete it.
+  - Modal pop up with delete and cancel buttons.
 ---
 ## Stretch Goals
 ## 4.Shopping Cart
