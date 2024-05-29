@@ -30,6 +30,8 @@ Table Product {
 }
 ```
 
+## Product Image Table
+```
 Table ProductImage {
   id integer [primary key]
   product_id integer
@@ -37,7 +39,10 @@ Table ProductImage {
   created_at timestamp
   updated_at timestamp 
 }
+```
 
+## Review Table
+```
 Table Review {
   id integer [primary key]
   user_id integer
@@ -47,7 +52,10 @@ Table Review {
   created_at timestamp
   updated_at timestamp 
 }
+```
 
+## Cart Table
+```
 Table Cart {
   id integer [primary key]
   user_id integer
@@ -58,7 +66,10 @@ Table Cart {
   created_at timestamp
   updated_at timestamp 
 }
+```
 
+## Favorite Table
+```
 Table Favorite {
   id integer [primary key]
   user_id integer
@@ -66,6 +77,7 @@ Table Favorite {
   created_at timestamp
   updated_at timestamp 
 }
+```
 
 
 --- 
