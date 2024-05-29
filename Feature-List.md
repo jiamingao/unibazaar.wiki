@@ -1,4 +1,4 @@
-## 1. New account creation, log in, log out, and guest/demo login
+## 1. Users
 * Users can sign up, log in, and log out.
   - Users not logged in will only see the landing page.
     - Dedicated buttons for sign up and log in.
