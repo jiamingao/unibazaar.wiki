@@ -11,10 +11,10 @@
   - If I enter invalid data, the website should inform me of the errors and repopulate the form with my valid entries, except my password.
 ### Demo User
 * As an unregistered and unauthorized user, I want to use a demo log in to try the site, so that I can test the site's features without personal credentials.
-* A dedicated demo login button is available on the login modal, which logs me in as a demo user and directs me to the main page.
+  - A dedicated demo login button is available on the login modal, which logs me in as a demo user and directs me to the main page.
 ### Log Out
 * As a logged-in user, I want to log out of my account via the logout button, so that I can secure my session.
-* The logout button is accessible from the profile dropdown on any page, and clicking it logs me out and redirects me to the landing page.
+  - The logout button is accessible from the profile dropdown on any page, and clicking it logs me out and redirects me to the landing page.
 ## Products
 ### View Products
 * As a user, I want to view all available products and my own products, so that I can browse what's available or check my listings.
