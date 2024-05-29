@@ -14,7 +14,7 @@
   - Users logged in will see a dedicated Logout button from the profile dropdown in the user management section.
 * Logged out users are directed back to the landing page.
  
-## 2. Products
+## 2.Products
 * Users should be able to view all products as well as their own products.
 * Users should be able to create a product.
 *Users should be able to update their product(s)
@@ -23,7 +23,7 @@
 * Users should be able to delete their Product(s).
  -An delete button beside the product and the product owner delete the product.
  -Modal pop up with delete and cancel buttons.
-##3.Reviews
+## 3.Reviews
 *Users should be able to view all reviews on a product.
 *Users should be able to create a review for a product.
  -if the user is the product owner, he cannot write a review
@@ -35,18 +35,18 @@
  -An delete sign beside the reviwe and the review owner delete it.
  -Modal pop up with delete and cancel buttons.
 ---
-##Stretch Goals
-##Shopping Cart
+## Stretch Goals
+## 4.Shopping Cart
 *Users should be able to view all products added to their cart.
 *Users should be able to add products to their shopping cart.
 *Users should be able to remove products from their shopping cart.
 *Users should be able to preform a "transaction" to complete their purchase.
 
-##Favorites
+## 5.Favorites
 *Users should be able to view all of their favorite products.
 *Users should be able to favorite products.
 *Users should be able to delete products from their favorites.
 
-##Search
+## 6.Search
 *Users should be able to search for Products.
 *Users should be able to view the results of their search.
