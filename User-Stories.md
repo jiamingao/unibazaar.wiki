@@ -1,14 +1,14 @@
 ## Users
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up modal, so that I can create a new account.
-  - When I click the sign up button on the landing page, a sign up modal appears allowing me to enter my email, username, and preferred password.
- - If my sign up is successful, I am automatically logged in and directed to the main page.
- - If I enter invalid data, the website should inform me of the errors and repopulate the form with my valid entries, except my password, to try again.
+  - When I click the sign up button on the landing page, a sign up modal appears allowing me to enter my email, username, firstname, lastname, and preferred password.
+  - If my sign up is successful, I am automatically logged in and directed to the main page.
+  - If I enter invalid data, the website should inform me of the errors and repopulate the form with my valid entries, except my password, to try again.
 ### Log In
 * As a registered and unauthorized user, I want to be able to log in via a login modal, so that I can access my account.
-- When I click the log in button on the landing page, a login modal appears allowing me to enter my email and password.
-- If my login is successful, I am directed to the main page.
-- If I enter invalid data, the website should inform me of the errors and repopulate the form with my valid entries, except my password.
+  - When I click the log in button on the landing page, a login modal appears allowing me to enter my email and password.
+  - If my login is successful, I am directed to the main page.
+  - If I enter invalid data, the website should inform me of the errors and repopulate the form with my valid entries, except my password.
 ### Demo User
 * As an unregistered and unauthorized user, I want to use a demo log in to try the site, so that I can test the site's features without personal credentials.
 * A dedicated demo login button is available on the login modal, which logs me in as a demo user and directs me to the main page.
