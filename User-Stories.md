@@ -38,13 +38,20 @@
 * If I am not the product owner, I will not be able to delete the product.
 ## Reviews
 ### View Reviews
-* As a user, I want to view all reviews on a product, so that I can gauge other users' opinions and experiences.
+* As a user, I want to view all reviews left by others on a product to better understand other customers' experiences and satisfaction.
+  - On each product's detail page, a section should be dedicated to displaying all reviews, showing each reviewer's username, rating, posting time, and text comment.
 ### Create a Review
-* As a user who is not the product owner, I want to create a review for a product, so that I can share my experience with others.
-* A form to submit my rating and comments is available through a modal pop up.
+* As a purchaser of a product (excluding the product owner), I want to create a review for a product to share my feedback with other potential buyers.
+  - On the product detail page, a button labeled "Write Review" should open a modal with a form requiring a star rating and a text comment.
+  - Submitting the review should add it to the product's review section, visible to all users, and I should receive a notification confirming the review's publication.
 ### Update a Review
-* As a review author, I want to update my review for a product, so that I can modify my rating or comments if my opinion changes.
-* An edit button beside my review opens a modal with a form for updating my review.
+* As a review author, I want to edit my review if my opinion changes or I want to add more details.
+  - Next to my review on a product page, an "Edit" button should allow me to open a modal with a form pre-filled with my existing review.
+  - I can update the star rating and/or text and submit the updated review, which should be immediately reflected on the product page without refreshing.
+* If I am not the review author, I will not be able to edit the review.
+
 ### Delete a Review
-* As a review author, I want to delete my review from a product, so that I can remove my feedback if I choose.
-* A delete sign beside my review opens a modal with delete and cancel options to confirm the deletion.
+* As a review author, I want to delete my review if I no longer wish to have it displayed.
+  - Next to my review, a "Delete" button should open a modal asking for confirmation to delete the review, with options to either proceed with the deletion or cancel.
+  - Confirming deletion should remove the review from the product page and notify me that my review has been removed.
+* If I am not the review author, I will not be able to delete the review.
