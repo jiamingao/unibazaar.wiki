@@ -17,16 +17,25 @@
   - The logout button is accessible from the profile dropdown on any page, and clicking it logs me out and redirects me to the landing page.
 ## Products
 ### View Products
-* As a user, I want to view all available products and my own products, so that I can browse what's available or check my listings.
+* As a user, I want to view all available products as well as products I have listed, so that I can browse the full range of items or check on my own listings.
+  - Upon accessing the products page, I should see a list of all products with basic details like name, price, and a thumbnail image.
+  - A separate section or filter should allow me to easily view only the products I want to see.
 ### Create a Product
-* As a user, I want to create a new product, so that I can list my item for others to see.
-* A form to input details like product name, picture, price, and description is available for creating a new product.
+* As a user, I want to create a new product listing, so that I can offer my items to others on the platform.
+  - From the products page, I can click an "Add Product" button which opens a modal with fields for the product name, picture, price, and description.
+  - Upon submitting the form, the product should be added to the list of available products, and I should receive confirmation of the listing.
 ### Update a Product
-* As a product owner, I want to update my product details, so that I can correct or change information as necessary.
-* An update button beside my product opens a modal with a form to update the product's name, picture, price, and description.
+* As a product owner, I want to update my product details to ensure the listing remains accurate and appealing.
+  - Next to each product I own, an "Update" button should be visible.
+  - Clicking this button should open a modal with a pre-filled form containing the existing details of the product (name, picture, price, description).
+  - I can change any of the details and submit the form to update the product listing, with immediate updates reflected on the product page.
+* If I am not the product owner, I will not be able to edit the product.
 ### Delete a Product
-* As a product owner, I want to delete my product, so that I can remove items that are no longer available or were listed in error.
-* A delete button beside my product opens a modal with delete and cancel options to confirm the deletion.
+* As a product owner, I want to delete a product listing if I want.
+  - Beside each product I own, a "Delete" button should be visible.
+  - Clicking this button should open a confirmation modal asking if I'm sure I want to delete the product, with options to cancel or confirm the deletion.
+  - Confirming the deletion should remove the product from the listing and notify me that the product has been successfully deleted.
+* If I am not the product owner, I will not be able to delete the product.
 ## Reviews
 ### View Reviews
 * As a user, I want to view all reviews on a product, so that I can gauge other users' opinions and experiences.
