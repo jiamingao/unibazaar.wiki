@@ -3,7 +3,7 @@
 ## four features
 ![Database Schema Image](https://i.postimg.cc/65T8fnkk/Untitled.png)
 
-## User Table
+### User Table
 ```
 Table User {
   id integer [primary key]
@@ -17,7 +17,7 @@ Table User {
 }
 ```
 
-## Product Table
+### Product Table
 ```
 Table Product {
   id integer [primary key]
@@ -32,7 +32,7 @@ Table Product {
 }
 ```
 
-## Product Image Table
+### Product Image Table
 ```
 Table ProductImage {
   id integer [primary key]
@@ -43,7 +43,7 @@ Table ProductImage {
 }
 ```
 
-## Review Table
+### Review Table
 ```
 Table Review {
   id integer [primary key]
@@ -56,7 +56,7 @@ Table Review {
 }
 ```
 
-## Cart Table
+### Cart Table
 ```
 Table Cart {
   id integer [primary key]
@@ -70,7 +70,7 @@ Table Cart {
 }
 ```
 
-## Favorite Table
+### Favorite Table
 ```
 Table Favorite {
   id integer [primary key]
